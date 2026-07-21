@@ -1,0 +1,51 @@
+table {
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+    border-spacing: 1px;
+
+}
+
+th {
+    background-color: #0f94d7;
+    height: 30px;
+
+
+}
+
+td {
+    background-color: #10Bab65a;
+    height: 30ox;
+    border: 4px solid #0bb1c45f;
+}
+
+#x {
+    display: flex;
+    gap: 20px;
+}
+
+#item1 {
+    display: none;
+}
+
+/* الصورة + الشكل الافتراضي */
+.card .details {
+    display: none;
+}
+
+/* عند الضغط */
+#item1:checked+.card img {
+    display: none;
+}
+
+#item1:checked+.card .details {
+    display: block;
+}
+
+
+
+.link {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+}

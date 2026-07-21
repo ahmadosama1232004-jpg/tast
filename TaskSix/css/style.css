@@ -1,0 +1,174 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+div .logo1 {
+    width: 50px;
+    margin-top: 10px;
+}
+
+div .images {
+    width: 400px;
+}
+
+input {
+    width: 100%;
+    margin: 3px 0;
+    border: 1px solid #c0b9b9;
+    border-radius: 5px;
+    padding: 15px;
+
+}
+
+div button {
+    display: block;
+    width: 100%;
+    margin: 3px 0;
+    background-color: #b8d4f7;
+    color: white;
+    border: 1px solid #b8d4f7;
+    border-radius: 20px;
+    padding: 15px;
+
+}
+
+div a.Forgot {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    color: #000;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    padding: 15px;
+}
+
+div a.logwith {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    border: 1px solid #c0b9b9;
+    border-radius: 20px;
+    color: #000;
+    padding: 15px;
+}
+
+div a.create {
+    display: block;
+    text-decoration: none;
+    text-align: center;
+    border: 1px solid #0064e0;
+    border-radius: 20px;
+    margin: 10px 0;
+    color: #0064e0;
+    padding: 15px;
+
+}
+
+div p.meta {
+    text-align: center;
+}
+
+.partners {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.form1 {
+    border-left: 1px solid #c0b9b9;
+    padding-left: 10px;
+    font-size: 14px;
+}
+
+.content {
+    border-bottom: 1px solid #c0b9b9;
+    margin-bottom: 20px;
+    font-size: 14px;
+}
+
+p{
+    text-align: center;
+    font-size: 35px;
+
+}
+
+span {
+    text-align: center;
+    background: linear-gradient(90deg,
+            #405DE6,
+            #833AB4,
+            #C13584,
+            #E1306C,
+            #FD1D1D,
+            #FCAF45);
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+.loginto{
+    text-align: left;
+    margin-top: 80px;
+    font-size: 25px;
+}
+
+nav {
+
+    font: size 12px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+
+
+}
+
+footer nav a {
+    text-decoration: none;
+    color: #797777;
+    text-transform: capitalize;
+}
+
+select {
+    border: 0;
+    width: 60px;
+    color: #797777;
+    font-size: 12px;
+
+}
+
+.property {
+    font-size: 10px;
+    color: #797777;
+    font-size: 12px;
+}
+
+.Forgot {
+    border: 0px;
+    border-radius: 20px;
+    padding: 8px;
+    font-size: 18px;
+}
+
+input:hover,
+.logwith:hover,
+.create:hover,
+.Forgot:hover {
+    background-color: #e6e2e2;
+}
+
+.part {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}

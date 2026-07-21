@@ -1,0 +1,90 @@
+@font-face {
+    font-family: 'gt';
+    src: url(font/GT-America-Compressed-Black-Italic-Trial.otf);
+}
+
+@font-face {
+    font-family: 'Gt';
+    src: url(../TaskFive/font/GT-America-Compressed-Black-Trial.otf);
+}
+
+body {
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+section {
+    border: 1px solid black;
+    margin: 2px 0;
+    width: 100%;
+    padding: 10px;
+}
+
+.section1,
+.section2,
+.section3 {
+    background-image: url(تنزيل.webp);
+}
+
+.container {
+    text-align: center;
+    font-family: 'gt';
+
+
+}
+
+.container p {
+    width: 80%;
+    margin: 0 auto;
+}
+
+
+
+.iframe1 {
+
+    display: block;
+    width: 300px;
+    height: 200px;
+    margin: 10px auto;
+    border: 1px dotted red;
+
+}
+
+.map {
+    height: 300px;
+    margin: 10px 10px 10px 0;
+    width: 50%;
+
+
+}
+
+.map:hover {
+    border-radius: 50%;
+    border: 1px solid black;
+}
+
+.parent {
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+
+
+}
+
+.login-container {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    font-family: 'Gt';
+}
+
+#pass,
+#uasr {
+    box-shadow: 10px 10px 10px black;
+    background-color: #F5F5DC;
+    font: bold 18px fantasy;
+
+}

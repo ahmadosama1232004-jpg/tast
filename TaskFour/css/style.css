@@ -1,0 +1,36 @@
+body {
+    background-image: url(تنزيل.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background: linear-gradient();
+
+}
+
+
+.img {
+    display: block;
+    margin: auto;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+
+h1,
+h3 {
+    text-align: center;
+    text-transform: capitalize;
+}
+
+.facebook {
+    color: blue;
+}
+
+.instagram {
+    color: red;
+}
+
+.x {
+    color: #000;
+}

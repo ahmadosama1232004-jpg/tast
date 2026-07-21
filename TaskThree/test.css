@@ -1,0 +1,45 @@
+body {
+    background-image: url(تنزيل.webp);
+    background-repeat: repeat;
+
+}
+
+
+fieldset {
+    box-shadow: 10px 10px 10px black;
+    background-color: #F5F5DC;
+    width: 200px;
+    margin: auto;
+
+}
+
+textarea {
+    display: block;
+    margin: auto;
+
+}
+
+#clik {
+    text-align: center;
+}
+
+
+
+#pass,
+#uasr {
+    box-shadow: 10px 10px 10px black;
+    background-color: #F5F5DC;
+    font: bold 18px fantasy;
+
+}
+
+textarea {
+    box-shadow: 10px 10px 10px black;
+    background-color: #F5F5DC;
+
+}
+
+legend {
+    text-align: left;
+    font: bold 18px fantasy;
+}

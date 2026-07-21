@@ -1,0 +1,80 @@
+body {
+    background-color: #c2fdfd;
+}
+
+main {
+    margin: 0;
+
+}
+
+form div label {
+    display: block;
+    font-size: 25px;
+}
+
+form {
+    border: 1px solid aquamarine;
+    width: 400px;
+    padding: 20px;
+    background-color: aquamarine;
+    border-radius: 10px;
+}
+form:hover{
+       box-shadow: 5px 5px 15px 15px #00000033; 
+}
+
+section {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+form input {
+    padding: 10px;
+    margin: 5px;
+    outline: none;
+    border-radius: 8px;
+    width: 80%;
+}
+
+form input:focus {
+    border-color: aqua;
+    box-shadow: 5px 5px 15px 15px #00000033;
+}
+
+form .but {
+    font-size: 20px;
+    margin-left: 15px;
+    background-color: #e0fafa;
+}
+
+form .but:focus {
+    background-color: #9df8f8;
+}
+section div img{
+   border: 20px solid white; 
+   border-radius: 20px;
+   
+}
+section div img:hover{
+       box-shadow: 5px 5px 15px 15px #00000033;
+}
+section div img:focus{
+border: 20px solid black; 
+}
+
+table {
+    margin-top: 100px;
+    margin-left: 400px;
+    display: none;
+}
+
+table,
+th,
+td {
+    border: 1px solid aquamarine;
+    width: 500px;
+    height: 20px;
+    padding: 10px;
+    border-collapse: collapse;
+}

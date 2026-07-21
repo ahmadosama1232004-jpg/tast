@@ -1,0 +1,49 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+.container {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.container .hero{
+    margin: 80px;
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+.container .hero p button {
+background-color: #4b4949;
+color: white;
+border-radius: 10px;
+padding: 10px;
+font-size: 16px;
+font-weight: bold;
+margin: 10px 0 0 50px;
+}
+#hide{
+    position: fixed;
+    inset: 0;
+    background-color:  #00000080;
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+    visibility: hidden;
+}
+#hide i{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    font-size: 35px;
+    cursor: pointer;
+    color: black;
+}

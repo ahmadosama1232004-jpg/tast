@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="test.css">
+    <title>form</title>
+</head>
+
+<body>
+
+
+    <form action="" method="get" enctype="multipart/form-data">
+        <div id="log">
+            <fieldset>
+                <legend>login</legend>
+                <div id="uasrname">
+                    <label for="uasr">uasrname*</label><br>
+                    <input type="text" name="uasrname" id="uasr" required>
+                </div>
+                <br>
+                <div id="password">
+                    <label for="pass">password*</label> <br>
+                    <input id="pass" name="password" type="password" required>
+                </div>
+            </fieldset>
+        </div>
+        <br>
+        <fieldset>
+            <legend>Gender*</legend>
+
+            <div>
+
+                <input type="radio" name="gender" id="male" value="male">
+                <label for="male">Male</label>
+
+                <input type="radio" name="gender" id="Female" value="Female">
+                <label for="Female">Female</label>
+            </div>
+
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Programming Skill</legend>
+            <div>
+                <input type="checkbox" name="java[]" id="java" value="java">
+                <label for="java">java</label>
+
+                <input type="checkbox" name="c++[]" id="c++" checked value="c++">
+                <label for="c++">c++</label>
+
+                <input type="checkbox" name="c#[]" id="c#" value="c#">
+                <label for="c#">c#</label>
+            </div>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Fruit</legend>
+            <div> <label for="fruit">Chooes a fruit</label>
+                <select name="fruit" id="fruit">
+                    <option>Banana</option>
+                    <option>Apple</option>
+                    <option>Grapes</option>
+                </select>
+            </div>
+        </fieldset>
+        <br>
+        <div>
+            <textarea name="content" placeholder="Enter your comment here"></textarea>
+        </div>
+        <br>
+        <div id="clik">
+            <input style="box-shadow: 10px 10px 5px ;" type="submit" value="SENA">
+            <input style="box-shadow: 10px 10px 5px ;" type="reset" value="RESET">
+        </div>
+
+    </form>
+
+
+</body>
+
+</html>
